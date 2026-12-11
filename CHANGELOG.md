@@ -6,6 +6,13 @@ This project uses [Date Versioning](https://datevers.ing): each version is the U
 released, as `YY.MM.DD`, with `-1`, `-2` and so on for later releases that same day. Releases up
 to v1.3.1 used Semantic Versioning.
 
+## v26.12.11
+
+### Added
+
+- **ICO registration.** The org profile says Stux Group Ltd is registered with the UK Information Commissioner's
+  Office as a data controller, registration number ZC302579, linked to its entry on ico.org.uk
+
 ## v26.11.15-1
 
 ### Changed
