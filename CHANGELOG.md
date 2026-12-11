@@ -6,6 +6,12 @@ This project uses [Date Versioning](https://datevers.ing): each version is the U
 released, as `YY.MM.DD`, with `-1`, `-2` and so on for later releases that same day. Releases up
 to v1.3.1 used Semantic Versioning.
 
+## v26.12.11-1
+
+### Changed
+
+- The company number (13160574) on the org profile links to Stux Group Ltd's entry on Companies House
+
 ## v26.12.11
 
 ### Added
