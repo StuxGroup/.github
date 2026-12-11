@@ -41,12 +41,12 @@ Every service, brand, API and template is listed, with live status, at [services
 |---|---|---|
 | ☁️ [Stuxedo](https://stuxedo.com) | Hosting & cloud, the greener option. | [status.stuxedo.com](https://status.stuxedo.com) |
 | 🛠️ [Stux.Dev](https://stux.dev) | The tools we wished existed. | [status.stux.dev](https://status.stux.dev) |
-| 🏗️ [Stux.Cloud](https://stux.cloud) | The infrastructure underneath it all, quietly & securely. | [status.stux.cloud](https://status.stux.cloud) |
-| 🔌 [StuxAPIs](https://stuxapis.net) | The APIs and libraries powering the Stux.Group ecosystem. | [status.stuxapis.net](https://status.stuxapis.net) |
-| 🎵 [Stux.Music](https://stux.music) | Independent music, done right. | [status.stux.music](https://status.stux.music) |
-| 💡 [Stux.Digital](https://stux.digital) | Websites for businesses and creators, from idea to online. | [status.stux.digital](https://status.stux.digital) |
-| ✏️ [Stux.Design](https://stux.design) | Brand identities, logos and design, with purpose. | [status.stux.design](https://status.stux.design) |
 | 🎮 [Stux.Games](https://stux.games) | Games and open-source game tools, made to be played. | [status.stux.games](https://status.stux.games) |
+| 🎵 [Stux.Music](https://stux.music) | Independent music, done right. | [status.stux.music](https://status.stux.music) |
+| 🔌 [StuxAPIs](https://stuxapis.net) | The APIs and libraries powering the Stux.Group ecosystem. | [status.stuxapis.net](https://status.stuxapis.net) |
+| ✏️ [Stux.Design](https://stux.design) | Brand identities, logos and design, with purpose. | [status.stux.design](https://status.stux.design) |
+| 💡 [Stux.Digital](https://stux.digital) | Websites for businesses and creators, from idea to online. | [status.stux.digital](https://status.stux.digital) |
+| 🏗️ [Stux.Cloud](https://stux.cloud) | The infrastructure underneath it all, quietly & securely. | [status.stux.cloud](https://status.stux.cloud) |
 
 ### Service Status
 

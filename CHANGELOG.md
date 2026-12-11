@@ -6,6 +6,13 @@ This project uses [Date Versioning](https://datevers.ing): each version is the U
 released, as `YY.MM.DD`, with `-1`, `-2` and so on for later releases that same day. Releases up
 to v1.3.1 used Semantic Versioning.
 
+## v26.12.11-2
+
+### Changed
+
+- The Our Brands table is in the new brand order: Stuxedo, Stux.Dev, Stux.Games, Stux.Music, StuxAPIs, Stux.Design,
+  Stux.Digital, Stux.Cloud, matching stux.group and services.stux.group
+
 ## v26.12.11-1
 
 ### Changed
