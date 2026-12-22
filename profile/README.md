@@ -43,7 +43,7 @@ Every service, brand, API and template is listed, with live status, at [services
 | 🛠️ [Stux.Dev](https://stux.dev) | The tools we wished existed. | [status.stux.dev](https://status.stux.dev) |
 | 🎮 [Stux.Games](https://stux.games) | Games and open-source game tools, made to be played. | [status.stux.games](https://status.stux.games) |
 | 🎵 [Stux.Music](https://stux.music) | Independent music, done right. | [status.stux.music](https://status.stux.music) |
-| 🔌 [StuxAPIs](https://stuxapis.net) | The APIs and libraries powering the Stux.Group ecosystem. | [status.stuxapis.net](https://status.stuxapis.net) |
+| 🔌 [StuxAPIs](https://stuxapis.net) | The APIs and libraries that connect the Stux.Group ecosystem. | [status.stuxapis.net](https://status.stuxapis.net) |
 | ✏️ [Stux.Design](https://stux.design) | Brand identities, logos and design, with purpose. | [status.stux.design](https://status.stux.design) |
 | 💡 [Stux.Digital](https://stux.digital) | Websites for businesses and creators, from idea to online. | [status.stux.digital](https://status.stux.digital) |
 | 🏗️ [Stux.Cloud](https://stux.cloud) | The infrastructure underneath it all, quietly & securely. | [status.stux.cloud](https://status.stux.cloud) |
@@ -138,7 +138,7 @@ For legal, privacy, or copyright matters, contact [legal@stux.group](mailto:lega
           <picture><source media="(prefers-color-scheme: dark)" srcset="https://global.media.stuxapis.net/icon-light.png"><source media="(prefers-color-scheme: light)" srcset="https://global.media.stuxapis.net/icon-dark.png"><img src="https://global.media.stuxapis.net/icon-dark.png" width="80" alt="StuxAPIs icon"></picture><br>
           <b>StuxAPIs</b>
         </a><br>
-        <sub>Powering the Stux.Group Ecosystem</sub><br><br>
+        <sub>The Code That Connects</sub><br><br>
         <img width="480" src="https://raw.githubusercontent.com/StuxAPIs/.github/metrics/stats.svg" alt="StuxAPIs GitHub activity">
       </div>
     </td>
