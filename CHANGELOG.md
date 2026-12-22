@@ -6,6 +6,13 @@ This project uses [Date Versioning](https://datevers.ing): each version is the U
 released, as `YY.MM.DD`, with `-1`, `-2` and so on for later releases that same day. Releases up
 to v1.3.1 used Semantic Versioning.
 
+## v26.12.22
+
+### Changed
+
+- StuxAPIs' new motto, "The Code That Connects", under its icon in **Our Activity** (it was "Powering the Stux.Group
+  Ecosystem"), and its **Our Brands** description is now "The APIs and libraries that connect the Stux.Group ecosystem."
+
 ## v26.12.11-2
 
 ### Changed
